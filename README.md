@@ -1,0 +1,2 @@
+# Emergency-Evacuation-Flow-Controller-using-Queues
+Emergency Evacuation Flow Controller using Queues is a system designed to manage safe and orderly evacuation during emergencies. It uses the FIFO (First In First Out) queue principle to control crowd movement at exits. Priority queues handle injured, elderly, and children first, ensuring safety, reduced congestion, and efficient crowd management.
